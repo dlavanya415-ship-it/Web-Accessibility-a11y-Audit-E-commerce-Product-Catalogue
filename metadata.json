@@ -1,0 +1,6 @@
+{
+  "name": "Klara Architectural Goods",
+  "description": "WCAG 2.1 AA accessible 20,000-product architectural e-commerce catalogue with roving-tabindex navigation, real-time performance instrumentation, and security hardening.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
